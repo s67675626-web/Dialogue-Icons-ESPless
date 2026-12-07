@@ -1,0 +1,9 @@
+/build/
+/dist/
+/release/
+/new/
+/assets/
+/mod/
+/tools/make_icons.py
+/tools/package_release.py
+__pycache__/

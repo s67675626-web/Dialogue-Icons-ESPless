@@ -1,0 +1,4 @@
+LIBRARY DialogueIcons
+EXPORTS
+    NVSEPlugin_Query
+    NVSEPlugin_Load
